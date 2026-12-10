@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-27)
+## Unreleased (2026-12-10)
 
 <section class="commits">
 
@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`df59a79`](https://github.com/stdlib-js/stdlib/commit/df59a7906cc56ad1b4377f04b6e8a5a7cbacc707) - **refactor:** use `constants/float64/nan` in `stats/base/dists/gamma/mean` [(#17198)](https://github.com/stdlib-js/stdlib/pull/17198) _(by NginxL, Athan Reines)_
 -   [`b333125`](https://github.com/stdlib-js/stdlib/commit/b3331252f2341acd8411bfb6a9df5238509d56b5) - **test:** migrate `stats/base/dists/gamma/mean` to ULP-based assertions [(#15683)](https://github.com/stdlib-js/stdlib/pull/15683) _(by Athan Reines)_
 -   [`b5b7b4c`](https://github.com/stdlib-js/stdlib/commit/b5b7b4cf9937655b9167cb0145394c787f36faeb) - **refactor:** add `isnan` guards [(#13362)](https://github.com/stdlib-js/stdlib/pull/13362) _(by Philipp Burckhardt)_
 -   [`ca49ceb`](https://github.com/stdlib-js/stdlib/commit/ca49ceb1e17979e0ecb77bc50dedd14b7515b46f) - **refactor:** rename internal variable [(#13167)](https://github.com/stdlib-js/stdlib/pull/13167) _(by Philipp Burckhardt)_
@@ -28,9 +29,10 @@
 
 ### Contributors
 
-A total of 3 people contributed to this release. Thank you to the following contributors:
+A total of 4 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
+-   NginxL
 -   Philipp Burckhardt
 -   Siddhartha Mondal
 
